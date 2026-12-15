@@ -10,7 +10,7 @@ A developer community web app: sign up, build a profile, post to a feed, and fol
 - **Database:** SQLite (better-sqlite3), no setup needed
 - **Auth:** JWT tokens + bcrypt password hashing
 
-## Features
+## What it is
 - Signup / login with hashed passwords and JWT
 - Developer profiles (name, headline, bio, skills, GitHub, website), editable
 - Post feed: create and delete your own posts, "Everyone" and "Following" tabs
@@ -19,7 +19,7 @@ A developer community web app: sign up, build a profile, post to a feed, and fol
 - Hand-written CSS design (no UI framework): landing hero, live stats from `/api/stats`, sidebar layout, who-to-follow rail
 - Seeded demo data
 
-## Run it
+## How to run it
 Needs Node.js 18+.
 
 ```bash
